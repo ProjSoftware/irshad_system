@@ -1,0 +1,154 @@
+<section id="story" class="section">
+	<div class="container">
+		<h2 class="section-title">Our Story</h2>
+		<p class="section-subtitle">
+			The journey from inspiration to implementation.
+		</p>
+		<div class="story-content">
+			<div class="story-text">
+				<div class="story-section">
+					<h3>The Beginning</h3>
+					<p>
+						Irshad was born from a simple observation: people with disabilities in Bahrain faced unnecessary challenges in accessing basic services. As a university graduation project, we committed ourselves to creating a meaningful solution that could make a real difference in people's lives.
+					</p>
+				</div>
+				<div class="story-section">
+					<h3>Research and Discovery</h3>
+					<p>
+						We conducted extensive research, engaging directly with the disability community in Bahrain. Through interviews, surveys, and observation, we identified the core challenges and opportunities. This human-centered approach ensured that every feature we designed addressed real needs.
+					</p>
+				</div>
+				<div class="story-section">
+					<h3>Development Journey</h3>
+					<p>
+						The development process involved careful consideration of accessibility standards, user experience design, and technical implementation. We iterated continuously, incorporating feedback from potential users to refine and improve the application at every stage.
+					</p>
+				</div>
+				<div class="story-section">
+					<h3>Our Vision</h3>
+					<p>
+Building inclusive and aware society where people with disabilities can access various services 
+without any cognitive barriers. The vision aims to create an urban and technological 
+environment that caters to the needs of all, providing them with equal opportunities to 
+participate in daily and community life.
+					</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.section {
+		background: var(--bg-light);
+	}
+
+	.story-content {
+		display: grid;
+		grid-template-columns: 1fr 350px;
+		gap: 64px;
+		align-items: start;
+	}
+
+	.story-section {
+		margin-bottom: 40px;
+	}
+
+	.story-section:last-child {
+		margin-bottom: 0;
+	}
+
+	.story-section h3 {
+		font-size: 1.5rem;
+		color: var(--primary-blue);
+		margin-bottom: 16px;
+	}
+
+	.story-section p {
+		color: var(--text-light);
+		line-height: 1.8;
+		font-size: 1.0625rem;
+	}
+
+	.story-timeline {
+		position: relative;
+		padding: 24px;
+		background: var(--white);
+		border-radius: 12px;
+		border: 1px solid var(--border-color);
+	}
+
+	.story-timeline::before {
+		content: '';
+		position: absolute;
+		left: 40px;
+		top: 60px;
+		bottom: 60px;
+		width: 2px;
+		background: var(--light-blue);
+	}
+
+	.timeline-item {
+		position: relative;
+		padding-left: 48px;
+		margin-bottom: 32px;
+	}
+
+	.timeline-item:last-child {
+		margin-bottom: 0;
+	}
+
+	.timeline-dot {
+		position: absolute;
+		left: 16px;
+		top: 8px;
+		width: 16px;
+		height: 16px;
+		background: var(--secondary-blue);
+		border-radius: 50%;
+		border: 3px solid var(--white);
+		box-shadow: 0 0 0 2px var(--secondary-blue);
+	}
+
+	.timeline-content h4 {
+		font-size: 1.125rem;
+		color: var(--text-dark);
+		margin-bottom: 4px;
+	}
+
+	.timeline-content p {
+		color: var(--text-light);
+		font-size: 0.9375rem;
+	}
+
+	@media (max-width: 1024px) {
+		.story-content {
+			grid-template-columns: 1fr;
+			gap: 48px;
+		}
+
+		.story-timeline {
+			max-width: 500px;
+			margin: 0 auto;
+		}
+	}
+
+	@media (max-width: 768px) {
+		.story-section {
+			margin-bottom: 32px;
+		}
+
+		.story-timeline::before {
+			left: 32px;
+		}
+
+		.timeline-item {
+			padding-left: 40px;
+			margin-bottom: 24px;
+		}
+
+		.timeline-dot {
+			left: 8px;
+		}
+	}
+</style>

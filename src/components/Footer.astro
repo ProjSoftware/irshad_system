@@ -1,0 +1,169 @@
+<footer class="footer">
+	<div class="container">
+		<div class="footer-content">
+			<div class="footer-main">
+				<h3 class="footer-brand">Irshad</h3>
+				<p class="footer-tagline">Empowering Accessibility in Bahrain</p>
+				<p class="footer-description">
+					A university graduation project dedicated to improving the quality of life for people with disabilities through accessible technology.
+				</p>
+			</div>
+
+			<div class="footer-links">
+				<div class="footer-section">
+					<h4>Project</h4>
+					<ul>
+						<li><a href="#about">About</a></li>
+						<li><a href="#problem">Problem Statement</a></li>
+						<li><a href="#story">Our Story</a></li>
+						<li><a href="#features">Features</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-section">
+					<h4>Technical</h4>
+					<ul>
+						<li><a href="#future">Future Work</a></li>
+						<li><a href="#team">Team</a></li>
+					</ul>
+				</div>
+			</div>
+		</div>
+
+		<div class="footer-bottom">
+			<p class="copyright">
+				&copy; 2025 Irshad Project. a university graduation project.
+			</p>
+			<p class="footer-note">
+				Committed to building a more inclusive and accessible Bahrain.
+			</p>
+		</div>
+	</div>
+</footer>
+
+<style>
+	.footer {
+		background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
+		color: var(--white);
+		padding: 64px 0 32px;
+	}
+
+	.footer-content {
+		display: grid;
+		grid-template-columns: 1.5fr 2fr;
+		gap: 64px;
+		margin-bottom: 48px;
+		padding-bottom: 48px;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+	}
+
+	.footer-brand {
+		font-size: 2rem;
+		font-weight: 700;
+		color: var(--white);
+		margin-bottom: 12px;
+	}
+
+	.footer-tagline {
+		font-size: 1.125rem;
+		font-weight: 500;
+		margin-bottom: 16px;
+		opacity: 0.95;
+	}
+
+	.footer-description {
+		color: var(--white);
+		opacity: 0.85;
+		line-height: 1.7;
+		font-size: 0.9375rem;
+	}
+
+	.footer-links {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 32px;
+	}
+
+	.footer-section h4 {
+		font-size: 1.125rem;
+		color: var(--white);
+		margin-bottom: 16px;
+		font-weight: 600;
+	}
+
+	.footer-section ul {
+		list-style: none;
+		padding: 0;
+	}
+
+	.footer-section li {
+		margin-bottom: 10px;
+	}
+
+	.footer-section a {
+		color: var(--white);
+		opacity: 0.85;
+		transition: all 0.3s ease;
+		font-size: 0.9375rem;
+	}
+
+	.footer-section a:hover {
+		opacity: 1;
+		padding-left: 4px;
+		color: var(--light-blue);
+	}
+
+	.footer-bottom {
+		text-align: center;
+	}
+
+	.copyright {
+		color: var(--white);
+		opacity: 0.85;
+		font-size: 0.9375rem;
+		margin-bottom: 8px;
+	}
+
+	.footer-note {
+		color: var(--white);
+		opacity: 0.75;
+		font-size: 0.875rem;
+		font-style: italic;
+	}
+
+	@media (max-width: 1024px) {
+		.footer-content {
+			grid-template-columns: 1fr;
+			gap: 48px;
+		}
+
+		.footer-links {
+			grid-template-columns: repeat(3, 1fr);
+		}
+	}
+
+	@media (max-width: 768px) {
+		.footer {
+			padding: 48px 0 24px;
+		}
+
+		.footer-content {
+			gap: 40px;
+			margin-bottom: 32px;
+			padding-bottom: 32px;
+		}
+
+		.footer-links {
+			grid-template-columns: 1fr;
+			gap: 32px;
+		}
+
+		.footer-brand {
+			font-size: 1.75rem;
+		}
+
+		.footer-tagline {
+			font-size: 1rem;
+		}
+	}
+</style>

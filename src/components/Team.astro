@@ -1,0 +1,152 @@
+<section id="team" class="section">
+  <div class="container">
+    <h2 class="section-title">Our Team</h2>
+    <p class="section-subtitle">
+      Meet the dedicated Seniors behind Irshad.
+    </p>
+    <div class="team-content">
+      <div class="team-intro">
+        <p>
+          Irshad is the result of collaboration, dedication, and a shared vision for a more accessible Bahrain. We are a group of Seniors driven by empathy, innovation, and the desire to support the silent heroes in our communities.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-member">
+          <div class="member-avatar-container">
+            <div class="member-avatar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <a href="https://www.linkedin.com/in/noor-almuhsin" target="_blank" class="linkedin-badge">in</a>
+          </div>
+          <h3>Noor Almohsen</h3>
+          <p class="role">Information Systems</p>
+        </div>
+
+        <div class="team-member">
+          <div class="member-avatar-container">
+            <div class="member-avatar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <a href="https://www.linkedin.com/in/layla-alshaikh" target="_blank" class="linkedin-badge">in</a>
+          </div>
+          <h3>Layla Alshaikh</h3>
+          <p class="role">Information Systems</p>
+        </div>
+
+        <div class="team-member">
+          <div class="member-avatar-container">
+            <div class="member-avatar">
+              <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </div>
+            <a href="https://www.linkedin.com/in/sarah-hasan-5650282b7?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B3x8oyjJKTLGCx4IO0XPrnA%3D%3D " target="_blank" class="linkedin-badge">in</a>
+          </div>
+          <h3>Sarah Homaidan</h3>
+          <p class="role">Software Engineering</p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  :root {
+    --primary-blue: #143D69;
+    --secondary-blue: #3b82f6;
+    --linkedin-blue: #0A66C2;
+    --text-dark: #1E3A52;
+    --text-light: #707070;
+    --white: #ffffff;
+    --bg-light: #F5F6FA;
+  }
+
+  .section { background: var(--white); padding: 80px 0; }
+  .team-intro { max-width: 800px; margin: 0 auto 56px; text-align: center; }
+  .team-intro p { font-size: 1.0625rem; color: var(--text-light); line-height: 1.8; }
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Fixed 3 columns for your 3 members */
+    gap: 32px;
+    margin-bottom: 64px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .team-member {
+    background: var(--bg-light);
+    padding: 40px 32px;
+    border-radius: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-member:hover {
+    border-color: var(--secondary-blue);
+    transform: translateY(-8px);
+    background: var(--white);
+    box-shadow: 0 12px 24px rgba(20, 61, 105, 0.1);
+  }
+
+  /* Avatar & LinkedIn Badge Logic */
+  .member-avatar-container {
+    position: relative;
+    margin-bottom: 24px;
+  }
+
+  .member-avatar {
+    width: 100px;
+    height: 100px;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+  }
+
+  .linkedin-badge {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: var(--linkedin-blue);
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-decoration: none;
+    border: 2px solid var(--white);
+    transition: transform 0.2s ease;
+  }
+
+  .linkedin-badge:hover { transform: scale(1.1); }
+
+  .team-member h3 { font-size: 1.25rem; color: var(--text-dark); margin-bottom: 4px; }
+  .role { font-size: 0.9rem; color: var(--secondary-blue); font-weight: 700; text-transform: uppercase; margin-bottom: 16px; letter-spacing: 0.5px; }
+  .description { color: var(--text-light); line-height: 1.6; font-size: 0.9375rem; }
+
+  @media (max-width: 992px) {
+    .team-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 600px) {
+    .team-grid { grid-template-columns: 1fr; }
+    .team-member { padding: 32px 24px; }
+  }
+</style>

@@ -1,0 +1,211 @@
+<section id="future" class="section">
+	<div class="container">
+		<h2 class="section-title">Future Work</h2>
+		<p class="section-subtitle">
+			Continuous improvement and expansion plans to better serve the community.
+		</p>
+		<div class="future-content">
+			<div class="future-intro">
+				<p>
+					While Irshad provides a solid foundation for supporting people with disabilities in Bahrain, we envision several enhancements and expansions that will make the platform even more valuable and comprehensive.
+				</p>
+			</div>
+
+			<div class="future-roadmap">
+				<div class="roadmap-item">
+					<div class="roadmap-header">
+						<span class="phase-tag">Phase 1</span>
+						<h3>Enhanced Features</h3>
+					</div>
+					<ul>
+						<li>AI-powered route optimization for wheelchair accessibility</li>
+						<li>Integration with smart home devices for independent living</li>
+						<li>Advanced voice control and gesture navigation</li>
+						<li>Community forum for peer support and knowledge sharing</li>
+					</ul>
+				</div>
+
+				<div class="roadmap-item">
+					<div class="roadmap-header">
+						<span class="phase-tag">Phase 2</span>
+						<h3>Service Expansion</h3>
+					</div>
+					<ul>
+						<li>Partnership with additional healthcare providers and specialists</li>
+						<li>Employment opportunities database for people with disabilities</li>
+						<li>Educational resources and online learning platforms</li>
+						<li>Emergency assistance and rapid response system</li>
+						<li>Integration with government services and social welfare programs</li>
+					</ul>
+				</div>
+
+				<div class="roadmap-item">
+					<div class="roadmap-header">
+						<span class="phase-tag">Phase 3</span>
+						<h3>Regional Growth</h3>
+					</div>
+					<ul>
+						<li>Expansion to other GCC countries with localized services</li>
+						<li>Collaboration with international accessibility organizations</li>
+						<li>Open API for third-party integrations and innovations</li>
+						<li>Research partnerships with universities for continuous improvement</li>
+						<li>Global best practices implementation and knowledge exchange</li>
+					</ul>
+				</div>
+
+				<div class="roadmap-item">
+					<div class="roadmap-header">
+						<span class="phase-tag">Phase 4</span>
+						<h3>Innovation & Research</h3>
+					</div>
+					<ul>
+						<li>Machine learning for personalized accessibility recommendations</li>
+						<li>Augmented reality features for navigation assistance</li>
+						<li>Wearable device integration for health monitoring</li>
+						<li>Predictive analytics for service demand and planning</li>
+						<li>Blockchain-based secure health record management</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	.section {
+		background: var(--white);
+	}
+
+	.future-intro {
+		max-width: 800px;
+		margin: 0 auto 64px;
+		text-align: center;
+	}
+
+	.future-intro p {
+		font-size: 1.125rem;
+		color: var(--text-light);
+		line-height: 1.8;
+	}
+
+	.future-roadmap {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+		gap: 32px;
+		margin-bottom: 64px;
+	}
+
+	.roadmap-item {
+		background: var(--bg-light);
+		padding: 32px;
+		border-radius: 12px;
+		border: 2px solid var(--border-color);
+		transition: all 0.3s ease;
+	}
+
+	.roadmap-item:hover {
+		border-color: var(--secondary-blue);
+		transform: translateY(-4px);
+		box-shadow: 0 8px 16px rgba(30, 64, 175, 0.1);
+	}
+
+	.roadmap-header {
+		margin-bottom: 20px;
+	}
+
+	.phase-tag {
+		display: inline-block;
+		background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+		color: var(--white);
+		padding: 6px 16px;
+		border-radius: 20px;
+		font-size: 0.875rem;
+		font-weight: 600;
+		margin-bottom: 12px;
+	}
+
+	.roadmap-item h3 {
+		font-size: 1.5rem;
+		color: var(--text-dark);
+		margin-bottom: 16px;
+	}
+
+	.roadmap-item ul {
+		list-style: none;
+		padding: 0;
+	}
+
+	.roadmap-item li {
+		color: var(--text-light);
+		padding: 10px 0;
+		padding-left: 28px;
+		position: relative;
+		line-height: 1.6;
+		border-bottom: 1px solid var(--border-color);
+	}
+
+	.roadmap-item li:last-child {
+		border-bottom: none;
+	}
+
+	.roadmap-item li::before {
+		content: '✓';
+		position: absolute;
+		left: 0;
+		color: var(--secondary-blue);
+		font-weight: bold;
+		font-size: 1.125rem;
+	}
+
+	.future-commitment {
+		background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+		padding: 48px;
+		border-radius: 16px;
+		color: var(--white);
+		text-align: center;
+		max-width: 900px;
+		margin: 0 auto;
+	}
+
+	.future-commitment h3 {
+		font-size: 1.875rem;
+		color: var(--white);
+		margin-bottom: 20px;
+	}
+
+	.future-commitment p {
+		font-size: 1.125rem;
+		line-height: 1.8;
+		opacity: 0.95;
+	}
+
+	@media (max-width: 1024px) {
+		.future-roadmap {
+			grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+		}
+	}
+
+	@media (max-width: 768px) {
+		.future-roadmap {
+			grid-template-columns: 1fr;
+			gap: 24px;
+			margin-bottom: 48px;
+		}
+
+		.roadmap-item {
+			padding: 24px;
+		}
+
+		.future-commitment {
+			padding: 32px 24px;
+		}
+
+		.future-commitment h3 {
+			font-size: 1.5rem;
+		}
+
+		.future-commitment p {
+			font-size: 1rem;
+		}
+	}
+</style>
